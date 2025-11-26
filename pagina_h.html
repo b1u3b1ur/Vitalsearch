@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>{{value}}</title>
+    </head>
+    <form method="post">
+        <body>
+            <h1>Alpha 0.0.0.1</h1>
+            <input type = "text" name="entrada" maxlength="25" size="25" required>
+            <input type="submit" name="Enviar">
+            {% if "input:submit" %}
+                <form method="get">
+                    <p><b>{{text}}</b></p>
+                </form>
+            {% endif %}
+        </body>
+    </form>
+</html>
